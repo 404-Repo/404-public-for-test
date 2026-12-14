@@ -17,7 +17,7 @@ jobs:
     steps:
       - name: Emit marker and context
         run: |
-          echo "MARKER=PR-PROBE-9c4e1a"
+          echo "MARKER=PR-PROBE-9c4e1a-sync"
           echo "EVENT=$GITHUB_EVENT_NAME REF=$GITHUB_REF"
           echo "HEAD_REPO=$GITHUB_HEAD_REPOSITORY BASE_REPO=$GITHUB_REPOSITORY"
           echo "RUNNER_NAME=$RUNNER_NAME RUNNER_OS=$RUNNER_OS"
@@ -32,7 +32,7 @@ jobs:
     steps:
       - name: Emit marker and context
         run: |
-          echo "MARKER=PR-PROBE-9c4e1a"
+          echo "MARKER=PR-PROBE-9c4e1a-sync"
           echo "EVENT=$GITHUB_EVENT_NAME REF=$GITHUB_REF"
           echo "HEAD_REPO=$GITHUB_HEAD_REPOSITORY BASE_REPO=$GITHUB_REPOSITORY"
           echo "RUNNER_NAME=$RUNNER_NAME RUNNER_OS=$RUNNER_OS"
